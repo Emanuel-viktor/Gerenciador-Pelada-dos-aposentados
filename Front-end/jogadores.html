@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jogadores | Pelada dos Aposentados</title>
+    <link rel="icon" href="img/logo.png" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="dashboard.css" />
+    <link rel="stylesheet" href="jogadores.css" />
+  </head>
+  <body>
+    <header>
+      <button
+        id="abrir"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+        aria-controls="sidebar"
+      >
+        ☰
+      </button>
+      <h1>Pelada dos Aposentados</h1>
+    </header>
+
+    <aside id="sidebar">
+      <img src="img/logo.png" alt="Escudo da Pelada dos Aposentados" />
+      <nav aria-label="Menu principal">
+        <a href="dashboard.html">🏠 Dashboard</a>
+        <a href="jogadores.html" aria-current="page">👥 Jogadores</a>
+        <a href="sorteio.html">🔀 Sorteio</a>
+        <a href="partida.html">⏱️ Partida</a>
+        <a href="relatorios.html">📊 Relatórios</a>
+        <a href="login.html" class="sair">🚪 Sair</a>
+      </nav>
+    </aside>
+    <div id="fundo"></div>
+
+    <main>
+      <h2>Novo jogador</h2>
+      <form id="form">
+        <label>Nome <input id="nome" required maxlength="60" /></label>
+        <label
+          >Telefone
+          <input
+            id="telefone"
+            type="tel"
+            maxlength="15"
+            placeholder="(83) 90000-0000"
+        /></label>
+        <label
+          >Estrelas
+          <select id="estrelas"></select
+        ></label>
+        <label>Foto <input id="foto" type="file" accept="image/*" /></label>
+        <button type="submit" id="salvar">Cadastrar</button>
+        <button type="button" id="cancelar" hidden>Cancelar edição</button>
+      </form>
+
+      <h2>Jogadores (<span id="total">0</span> ativos)</h2>
+      <input
+        id="busca"
+        type="search"
+        placeholder="Buscar pelo nome"
+        aria-label="Buscar pelo nome"
+      />
+
+      <ul id="lista"></ul>
+    </main>
+    <script src="dashboard.js"></script>
+    <script src="jogadores.js"></script>
+  </body>
+</html>

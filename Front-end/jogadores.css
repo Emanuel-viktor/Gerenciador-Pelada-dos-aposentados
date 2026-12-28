@@ -1,0 +1,18 @@
+form { display: grid; gap: 12px; padding: 16px; background: #000; border: 2px solid #fff; border-radius: 12px; }
+label { display: grid; gap: 4px; font-size: .9rem; font-weight: 600; }
+input, select { width: 100%; padding: 12px; font-size: 16px; color: #fff; background: #1c1c1c; border: 2px solid #555; border-radius: 8px; }
+main button { padding: 12px; font-weight: 600; color: #f5c518; background: none; border: 2px solid #f5c518; border-radius: 8px; cursor: pointer; }
+#salvar { color: #000; background: #f5c518; }
+[hidden] { display: none !important; }
+#lista { list-style: none; display: grid; gap: 8px; }
+#lista li { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 10px; background: #000; border: 1px solid #555; border-radius: 10px; }
+#lista li.inativo { opacity: .55; }
+.avatar { width: 44px; height: 44px; display: grid; place-items: center; object-fit: cover; border-radius: 50%; background: #333; font-weight: 600; }
+.dados { flex: 1; min-width: 130px; }
+.dados small { display: block; color: #f5c518; }
+#lista button { padding: 8px 10px; font-size: .85rem; }
+
+@media (min-width: 800px) {
+  form { grid-template-columns: 1fr 1fr; }
+  #salvar { grid-column: 1 / -1; }
+}
