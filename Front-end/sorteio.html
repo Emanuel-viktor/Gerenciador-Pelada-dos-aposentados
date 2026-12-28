@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sorteio | Pelada dos Aposentados</title>
+  <link rel="icon" href="img/logo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="dashboard.css">
+  <link rel="stylesheet" href="sorteio.css">
+</head>
+<body>
+  <header>
+    <button id="abrir" aria-label="Abrir menu" aria-expanded="false" aria-controls="sidebar">☰</button>
+    <h1>Pelada dos Aposentados</h1>
+  </header>
+
+  <aside id="sidebar">
+    <img src="img/logo.png" alt="Escudo da Pelada dos Aposentados">
+    <nav aria-label="Menu principal">
+      <a href="dashboard.html">🏠 Dashboard</a>
+      <a href="jogadores.html">👥 Jogadores</a>
+      <a href="sorteio.html" aria-current="page">🔀 Sorteio</a>
+      <a href="partida.html">⏱️ Partida</a>
+      <a href="relatorios.html">📊 Relatórios</a>
+      <a href="login.html" class="sair">🚪 Sair</a>
+    </nav>
+  </aside>
+  <div id="fundo"></div>
+
+  <main>
+    <h2>Quem veio hoje (<span id="total">0</span>/20)</h2>
+    <p class="exemplo">Jogadores de exemplo</p>
+    <button type="button" id="todos">Marcar os 20 primeiros</button>
+    <div id="presentes"></div>
+    <button type="button" id="sortear" disabled>Sortear times</button>
+    <p id="ordem" role="status"></p>
+    <div id="times"></div>
+  </main>
+  <script src="dashboard.js"></script>
+  <script src="sorteio.js"></script>
+</body>
+</html>
