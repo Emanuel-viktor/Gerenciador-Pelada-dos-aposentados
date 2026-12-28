@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | Pelada dos Aposentados</title>
+  <link rel="icon" href="img/logo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <header>
+    <button id="abrir" aria-label="Abrir menu" aria-expanded="false" aria-controls="sidebar">☰</button>
+    <h1>Pelada dos Aposentados</h1>
+  </header>
+
+  <aside id="sidebar">
+    <img src="img/logo.png" alt="Escudo da Pelada dos Aposentados">
+    <nav aria-label="Menu principal">
+      <a href="dashboard.html" aria-current="page">🏠 Dashboard</a>
+      <a href="jogadores.html">👥 Jogadores</a>
+      <a href="sorteio.html">🔀 Sorteio</a>
+      <a href="partida.html">⏱️ Partida</a>
+      <a href="relatorios.html">📊 Relatórios</a>
+      <a href="login.html" class="sair">🚪 Sair</a>
+    </nav>
+  </aside>
+  <div id="fundo"></div>
+
+  <main>
+    <a class="comecar" href="sorteio.html">Começar a pelada de hoje</a>
+    <p class="exemplo">Dados de exemplo</p>
+
+    <h2>Resumo do mês</h2>
+    <section class="resumo"><div class="cartao"><strong>24</strong><span>Jogadores ativos</span></div><div class="cartao"><strong>4</strong><span>Peladas</span></div><div class="cartao"><strong>48</strong><span>Partidas</span></div><div class="cartao"><strong>71</strong><span>Gols</span></div></section>
+
+    <h2>Destaques</h2>
+    <section class="destaques">
+      <div class="cartao"><span>⚽ Artilheiro</span><strong>Jogador A</strong><span>12 gols</span></div>
+      <div class="cartao"><span>🎯 Garçom</span><strong>Jogador C</strong><span>10 assistências</span></div>
+    </section>
+
+    <h2>Ranking do mês</h2>
+    <table>
+      <thead><tr><th>#</th><th>Jogador</th><th>Gols</th><th>Partidas</th><th>Média</th></tr></thead>
+      <tbody>
+        <tr><td>1º</td><td>Jogador A</td><td>12</td><td>14</td><td>0,86</td></tr>
+        <tr><td>2º</td><td>Jogador B</td><td>9</td><td>12</td><td>0,75</td></tr>
+        <tr><td>3º</td><td>Jogador C</td><td>8</td><td>15</td><td>0,53</td></tr>
+        <tr><td>4º</td><td>Jogador D</td><td>6</td><td>11</td><td>0,55</td></tr>
+        <tr><td>5º</td><td>Jogador E</td><td>5</td><td>13</td><td>0,38</td></tr>
+      </tbody>
+    </table>
+  </main>
+  <script src="dashboard.js"></script>
+</body>
+</html>
