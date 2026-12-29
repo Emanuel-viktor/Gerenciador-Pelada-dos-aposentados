@@ -6,15 +6,30 @@
   <title>Relatórios | Pelada dos Aposentados</title>
   <link rel="icon" href="img/logo.png">
   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="dashboard.css">
   <link rel="stylesheet" href="relatorios.css">
 </head>
 <body>
   <header>
-    <img src="img/logo.png" alt="Escudo da Pelada dos Aposentados">
-    <h1>Relatórios</h1>
-    <a href="login.html">Organizador</a>
+    <button id="abrir" aria-label="Abrir menu" aria-expanded="false" aria-controls="sidebar">☰</button>
+    <h1>Pelada dos Aposentados</h1>
   </header>
+
+  <aside id="sidebar">
+    <img src="img/logo.png" alt="Escudo da Pelada dos Aposentados">
+    <nav aria-label="Menu principal">
+      <a href="dashboard.html">🏠 Dashboard</a>
+      <a href="jogadores.html">👥 Jogadores</a>
+      <a href="sorteio.html">🔀 Sorteio</a>
+      <a href="partida.html">⏱️ Partida</a>
+      <a href="relatorios.html" aria-current="page">📊 Relatórios</a>
+      <a href="index.html" class="sair">🚪 Sair</a>
+    </nav>
+  </aside>
+  <div id="fundo"></div>
+
   <main>
+    <h2>Relatórios</h2>
     <div class="filtros">
       <label>Ano <select id="ano"><option>2026</option></select></label>
       <label>Mês <select id="mes"></select></label>
@@ -33,6 +48,7 @@
     </table>
     <p class="legenda">J: partidas · G: gols · A: assistências · Média: gols por partida</p>
   </main>
+  <script src="dashboard.js"></script>
   <script src="relatorios.js"></script>
 </body>
 </html>
