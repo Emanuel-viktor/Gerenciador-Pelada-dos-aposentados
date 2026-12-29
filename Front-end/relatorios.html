@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Relatórios | Pelada dos Aposentados</title>
+  <link rel="icon" href="img/logo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="relatorios.css">
+</head>
+<body>
+  <header>
+    <img src="img/logo.png" alt="Escudo da Pelada dos Aposentados">
+    <h1>Relatórios</h1>
+    <a href="login.html">Organizador</a>
+  </header>
+  <main>
+    <div class="filtros">
+      <label>Ano <select id="ano"><option>2026</option></select></label>
+      <label>Mês <select id="mes"></select></label>
+      <label>Domingo <select id="dia"></select></label>
+      <label>Ordenar por <select id="ordem">
+        <option value="gols">Gols</option>
+        <option value="assistencias">Assistências</option>
+        <option value="media">Média de gols</option>
+        <option value="partidas">Partidas</option>
+      </select></label>
+    </div>
+    <p class="exemplo">Dados de exemplo</p>
+    <table>
+      <thead><tr><th>#</th><th>Jogador</th><th title="Partidas">J</th><th title="Gols">G</th><th title="Assistências">A</th><th>Média</th></tr></thead>
+      <tbody id="tabela"></tbody>
+    </table>
+    <p class="legenda">J: partidas · G: gols · A: assistências · Média: gols por partida</p>
+  </main>
+  <script src="relatorios.js"></script>
+</body>
+</html>
