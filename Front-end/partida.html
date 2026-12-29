@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Partida | Pelada dos Aposentados</title>
+    <link rel="icon" href="img/logo.png" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="dashboard.css" />
+    <link rel="stylesheet" href="partida.css" />
+  </head>
+  <body>
+    <header>
+      <button
+        id="abrir"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+        aria-controls="sidebar"
+      >
+        ☰
+      </button>
+      <h1>Pelada dos Aposentados</h1>
+    </header>
+
+    <aside id="sidebar">
+      <img src="img/logo.png" alt="Escudo da Pelada dos Aposentados" />
+      <nav aria-label="Menu principal">
+        <a href="dashboard.html">🏠 Dashboard</a>
+        <a href="jogadores.html">👥 Jogadores</a>
+        <a href="sorteio.html">🔀 Sorteio</a>
+        <a href="partida.html" aria-current="page">⏱️ Partida</a>
+        <a href="relatorios.html">📊 Relatórios</a>
+        <a href="login.html" class="sair">🚪 Sair</a>
+      </nav>
+    </aside>
+    <div id="fundo"></div>
+
+    <main>
+      <div id="tempo" role="timer">08:00</div>
+      <div class="placar">
+        <div>
+          <h2 id="nome0"></h2>
+          <strong id="gols0">0</strong
+          ><button type="button" id="gol0">+ Gol</button>
+        </div>
+        <span>x</span>
+        <div>
+          <h2 id="nome1"></h2>
+          <strong id="gols1">0</strong
+          ><button type="button" id="gol1">+ Gol</button>
+        </div>
+      </div>
+      <button type="button" id="iniciar">Iniciar</button>
+      <button type="button" id="desfazer">Desfazer último gol</button>
+      <button type="button" id="encerrar">Encerrar partida</button>
+      <p id="aviso" role="status"></p>
+      <ul id="lances"></ul>
+      <h2>Próximos</h2>
+      <p id="fila"></p>
+
+      <h2>Relatório do dia</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Time</th>
+            <th title="Vitórias">V</th>
+            <th title="Empates">E</th>
+            <th title="Derrotas">D</th>
+            <th title="Gols feitos">GF</th>
+            <th title="Gols sofridos">GS</th>
+          </tr>
+        </thead>
+        <tbody id="tabela"></tbody>
+      </table>
+
+      <dialog id="janela">
+        <form method="dialog">
+          <h2 id="tituloGol"></h2>
+          <label
+            >Autor
+            <select id="autor"></select
+          ></label>
+          <label
+            >Assistência
+            <select id="assistente"></select
+          ></label>
+          <button value="ok">Confirmar gol</button>
+          <button value="cancelar">Cancelar</button>
+        </form>
+      </dialog>
+    </main>
+    <script src="dashboard.js"></script>
+    <script src="partida.js"></script>
+  </body>
+</html>
